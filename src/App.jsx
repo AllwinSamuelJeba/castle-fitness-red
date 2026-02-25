@@ -71,17 +71,17 @@ export default function App() {
             
             {/* Desktop Menu */}
             <div className="hidden md:flex space-x-8 items-center">
-              <button onClick={() => scrollToSection('services')} className="text-sm font-semibold hover:text-red-400 transition-colors uppercase tracking-wider">Services</button>
-              <button onClick={() => scrollToSection('styku')} className="text-sm font-semibold hover:text-red-400 transition-colors uppercase tracking-wider">STYKU 3D</button>
-              <button onClick={() => scrollToSection('about')} className="text-sm font-semibold hover:text-red-400 transition-colors uppercase tracking-wider">About</button>
-              <button onClick={() => scrollToSection('contact')} className="bg-red-600 hover:bg-red-700 text-white px-6 py-2.5 rounded-full font-bold transition-all transform hover:scale-105 uppercase tracking-wide text-sm">
+              <button onClick={() => scrollToSection('services')} className="cursor-pointer text-sm font-semibold hover:text-red-400 transition-colors uppercase tracking-wider">Services</button>
+              <button onClick={() => scrollToSection('styku')} className="cursor-pointer text-sm font-semibold hover:text-red-400 transition-colors uppercase tracking-wider">STYKU 3D</button>
+              <button onClick={() => scrollToSection('about')} className="cursor-pointer text-sm font-semibold hover:text-red-400 transition-colors uppercase tracking-wider">About</button>
+              <button onClick={() => scrollToSection('contact')} className="cursor-pointer bg-red-600 hover:bg-red-700 text-white px-6 py-2.5 rounded-full font-bold transition-all transform hover:scale-105 uppercase tracking-wide text-sm">
                 Join Now
               </button>
             </div>
 
             {/* Mobile Menu Button */}
             <div className="md:hidden flex items-center">
-              <button onClick={() => setIsMenuOpen(!isMenuOpen)} className="text-slate-300 hover:text-white">
+              <button onClick={() => setIsMenuOpen(!isMenuOpen)} className="cursor-pointer text-slate-300 hover:text-white">
                 {isMenuOpen ? <X className="w-8 h-8" /> : <Menu className="w-8 h-8" />}
               </button>
             </div>
@@ -92,10 +92,10 @@ export default function App() {
         {isMenuOpen && (
           <div className="md:hidden bg-slate-900 border-t border-slate-800 absolute w-full left-0 shadow-2xl">
             <div className="px-4 pt-2 pb-6 space-y-2">
-              <button onClick={() => scrollToSection('services')} className="block w-full text-left px-3 py-4 text-base font-medium hover:bg-slate-800 hover:text-red-400 rounded-md border-b border-slate-800">Services</button>
-              <button onClick={() => scrollToSection('styku')} className="block w-full text-left px-3 py-4 text-base font-medium hover:bg-slate-800 hover:text-red-400 rounded-md border-b border-slate-800">STYKU 3D Scans</button>
-              <button onClick={() => scrollToSection('about')} className="block w-full text-left px-3 py-4 text-base font-medium hover:bg-slate-800 hover:text-red-400 rounded-md border-b border-slate-800">About Us</button>
-              <button onClick={() => scrollToSection('contact')} className="block w-full text-left px-3 py-4 text-base font-bold text-red-500 hover:bg-slate-800 rounded-md">Contact / Join</button>
+              <button onClick={() => scrollToSection('services')} className="cursor-pointer block w-full text-left px-3 py-4 text-base font-medium hover:bg-slate-800 hover:text-red-400 rounded-md border-b border-slate-800">Services</button>
+              <button onClick={() => scrollToSection('styku')} className="cursor-pointer block w-full text-left px-3 py-4 text-base font-medium hover:bg-slate-800 hover:text-red-400 rounded-md border-b border-slate-800">STYKU 3D Scans</button>
+              <button onClick={() => scrollToSection('about')} className="cursor-pointer block w-full text-left px-3 py-4 text-base font-medium hover:bg-slate-800 hover:text-red-400 rounded-md border-b border-slate-800">About Us</button>
+              <button onClick={() => scrollToSection('contact')} className="cursor-pointer block w-full text-left px-3 py-4 text-base font-bold text-red-500 hover:bg-slate-800 rounded-md">Contact / Join</button>
             </div>
           </div>
         )}
@@ -127,11 +127,11 @@ export default function App() {
               Expert Personal Training, Group Fitness, Nutrition Coaching, and cutting-edge STYKU 3D Body Scanning to forge your best self.
             </p>
             <div className="flex flex-col sm:flex-row space-y-4 sm:space-y-0 sm:space-x-4">
-              <button onClick={() => scrollToSection('contact')} className="bg-red-600 hover:bg-red-700 text-white px-8 py-4 rounded-full font-bold text-lg transition-all transform hover:-translate-y-1 shadow-[0_10px_40px_-10px_rgba(220,38,38,0.5)] flex items-center justify-center">
+              <button onClick={() => scrollToSection('contact')} className="cursor-pointer bg-red-600 hover:bg-red-700 text-white px-8 py-4 rounded-full font-bold text-lg transition-all transform hover:-translate-y-1 shadow-[0_10px_40px_-10px_rgba(220,38,38,0.5)] flex items-center justify-center">
                 Book a Consultation
                 <ChevronRight className="w-5 h-5 ml-2" />
               </button>
-              <button onClick={() => scrollToSection('services')} className="bg-transparent border-2 border-slate-400 hover:border-white text-white px-8 py-4 rounded-full font-bold text-lg transition-all flex items-center justify-center">
+              <button onClick={() => scrollToSection('services')} className="cursor-pointer bg-transparent border-2 border-slate-400 hover:border-white text-white px-8 py-4 rounded-full font-bold text-lg transition-all flex items-center justify-center">
                 Explore Services
               </button>
             </div>
@@ -150,7 +150,7 @@ export default function App() {
 
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
             {services.map((service, index) => (
-              <div key={index} className="bg-slate-900 border border-slate-800 rounded-2xl p-8 hover:border-red-500/50 transition-colors group relative overflow-hidden">
+              <div key={index} className="cursor-pointer bg-slate-900 border border-slate-800 rounded-2xl p-8 hover:border-red-500/50 transition-colors group relative overflow-hidden">
                 <div className="absolute top-0 right-0 w-32 h-32 bg-red-500/5 rounded-full blur-3xl group-hover:bg-red-500/10 transition-colors"></div>
                 <div className="mb-6 inline-block bg-slate-950 p-4 rounded-xl shadow-inner">
                   {service.icon}
@@ -199,7 +199,7 @@ export default function App() {
                 ))}
               </ul>
 
-              <button onClick={() => scrollToSection('contact')} className="bg-white text-slate-900 px-8 py-4 rounded-full font-bold text-lg hover:bg-slate-200 transition-colors shadow-lg">
+              <button onClick={() => scrollToSection('contact')} className="cursor-pointer bg-white text-slate-900 px-8 py-4 rounded-full font-bold text-lg hover:bg-slate-200 transition-colors shadow-lg">
                 Book Your Scan Today
               </button>
             </div>
@@ -345,7 +345,7 @@ export default function App() {
                     <textarea rows="4" className="w-full bg-slate-800 border border-slate-700 rounded-lg px-4 py-3 text-white focus:outline-none focus:border-red-500 focus:ring-1 focus:ring-red-500 transition-colors" placeholder="Tell us about your goals..."></textarea>
                   </div>
 
-                  <button className="w-full bg-red-600 hover:bg-red-700 text-white font-bold py-4 rounded-lg transition-colors text-lg uppercase tracking-wide">
+                  <button className="cursor-pointer w-full bg-red-600 hover:bg-red-700 text-white font-bold py-4 rounded-lg transition-colors text-lg uppercase tracking-wide">
                     Send Message
                   </button>
                 </form>
@@ -368,9 +368,9 @@ export default function App() {
           </div>
           
           <div className="flex space-x-6">
-            <a href="#" className="text-slate-500 hover:text-white transition-colors">Instagram</a>
-            <a href="#" className="text-slate-500 hover:text-white transition-colors">Facebook</a>
-            <a href="#" className="text-slate-500 hover:text-white transition-colors">Twitter</a>
+            <a href="#" className="cursor-pointer text-slate-500 hover:text-white transition-colors">Instagram</a>
+            <a href="#" className="cursor-pointer text-slate-500 hover:text-white transition-colors">Facebook</a>
+            <a href="#" className="cursor-pointer text-slate-500 hover:text-white transition-colors">Twitter</a>
           </div>
         </div>
       </footer>

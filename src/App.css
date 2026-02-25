@@ -40,3 +40,13 @@
 .read-the-docs {
   color: #888;
 }
+
+button {
+  cursor: pointer;
+}
+
+[role="button"],
+a[href],
+.group {
+  cursor: pointer;
+}
